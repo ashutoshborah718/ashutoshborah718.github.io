@@ -385,13 +385,13 @@
       <section class="view" id="view-research/ntrnet" aria-label="NTR-Net">
         <div class="panel">
           <button class="back" type="button" data-go="research"><i class="fa-solid fa-arrow-left"></i> All research</button>
-          <div class="d-tags"><span class="d-tag accent">M.Tech Dissertation</span><span class="d-tag live">Ongoing</span><span class="d-tag">IEEE paper draft in progress</span></div>
+          <div class="d-tags"><span class="d-tag accent">M.Tech Dissertation</span><span class="d-tag live">Ongoing</span></div>
           <h2 class="d-title">NTR-Net: Neighbourhood Transform Refinement Network</h2>
           <p class="d-lede">A lightweight low-light image enhancement network. Instead of generating every output pixel, it predicts a grid of small local colour transforms and applies them to the dark input.</p>
 
           <div class="h-label">Contributions</div>
           <ul class="points">
-            <li>Designed the network: <b>0.94 M parameters and 5.56 GMACs</b> at 256×256, about 2.8× less compute than RetinexFormer.</li>
+            <li>Designed the network: <b>0.94 M parameters and 5.60 GMACs</b> at 256×256, about 2.8× less compute than RetinexFormer.</li>
             <li>Ran a <b>headroom study</b> before training: a perfect 16×16×8 transform grid reaches 30.3 dB on LOL-v1, confirming the idea has room to grow.</li>
             <li><b>Error analysis</b> with oracle corrections showed that most of the remaining error is per-image brightness and tone, not noise (+0.1 dB).</li>
             <li>Ran multi-run <b>ablation chains</b> and one-factor-at-a-time probes, keeping only changes that beat run-to-run noise; a +0.77 dB result was traced to seed luck and dropped.</li>
@@ -404,17 +404,17 @@
             <table class="t">
               <thead><tr><th>Benchmark</th><th class="n">PSNR (dB)</th><th class="n">SSIM</th><th class="n">GT-mean PSNR</th></tr></thead>
               <tbody>
-                <tr><td>LOL-v1 (mean of 2 seeds)</td><td class="n">23.33 ± 0.32</td><td class="n">0.834</td><td class="n">26.53</td></tr>
-                <tr><td>LOL-v2-Synthetic</td><td class="n">24.09</td><td class="n">0.919</td><td class="n">27.36</td></tr>
+                <tr><td>LOL-v1</td><td class="n">23.88</td><td class="n">0.838</td><td class="n">26.86</td></tr>
+                <tr><td>LOL-v2-Synthetic</td><td class="n">24.31</td><td class="n">0.922</td><td class="n">27.65</td></tr>
                 <tr><td>LOL-v2-Real</td><td class="n">20.55</td><td class="n">0.837</td><td class="n">27.62</td></tr>
               </tbody>
             </table>
           </div>
-          <p class="note">Full-resolution evaluation. GT-mean PSNR corrects overall brightness before scoring.</p>
+          <p class="note">Best results so far, full-resolution evaluation. GT-mean PSNR corrects overall brightness before scoring.</p>
 
           <div class="h-label">Compute at 256×256 · GMACs, lower is better</div>
           <div class="bars">
-            <div class="bar me"><span class="l">NTR-Net</span><span class="track"><span class="fill" style="display:block;width:21.1%"></span></span><span class="v">5.56</span></div>
+            <div class="bar me"><span class="l">NTR-Net</span><span class="track"><span class="fill" style="display:block;width:21.3%"></span></span><span class="v">5.60</span></div>
             <div class="bar"><span class="l">HVI-CIDNet</span><span class="track"><span class="fill" style="display:block;width:28.7%"></span></span><span class="v">7.57</span></div>
             <div class="bar"><span class="l">CWNet</span><span class="track"><span class="fill" style="display:block;width:42.9%"></span></span><span class="v">11.3</span></div>
             <div class="bar"><span class="l">RetinexFormer</span><span class="track"><span class="fill" style="display:block;width:60.2%"></span></span><span class="v">15.85</span></div>

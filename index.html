@@ -392,7 +392,7 @@
           <div class="h-label">Contributions</div>
           <ul class="points">
             <li>Designed the network: <b>0.94 M parameters and 5.60 GMACs</b> at 256×256, about 2.8× less compute than RetinexFormer.</li>
-            <li>Ran a <b>headroom study</b> before training: a perfect 16×16×8 transform grid reaches 30.3 dB on LOL-v1, confirming the idea has room to grow.</li>
+            <li>Ran a <b>headroom study</b> before training: a perfect fit of the model's 16×24×8 transform grid reaches 32.1 dB on LOL-v1, confirming the idea has room to grow.</li>
             <li><b>Error analysis</b> with oracle corrections showed that most of the remaining error is per-image brightness and tone, not noise (+0.1 dB).</li>
             <li>Ran multi-run <b>ablation chains</b> and one-factor-at-a-time probes, keeping only changes that beat run-to-run noise; a +0.77 dB result was traced to seed luck and dropped.</li>
             <li>Tested generalisation on <b>109 unseen images</b> from other cameras (LSRW and new LOL-v2 scenes).</li>
